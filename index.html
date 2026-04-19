@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FIRST TERM YOU DID ITTT❤️</title>
+
+<meta name="theme-color" content="#121212">
+<link rel="manifest" href="manifest.json">
+
+<style>
+body {
+    margin: 0;
+    font-family: sans-serif;
+    overflow: hidden;
+    background: rgb(20, 20, 20);
+}
+
+/* PAGES */
+.page {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-top: 80px;
+    align-items: center;
+    transition: 2s ease;
+    text-align: center;
+}
+
+.active { left: 0; }
+
+h1 {
+    color: white;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.9);
+}
+
+h4 {
+    color: white;
+    background: rgba(0,0,0,0.25);
+    padding: 8px 15px;
+    border-radius: 12px;
+}
+
+/* BUTTON */
+button {
+    margin-top: 100px;
+    padding: 15px 60px;
+    border: none;
+    border-radius: 15px;
+    background: #1e3426;
+    color: rgb(181, 215, 179);
+    cursor: pointer;
+}
+
+/* BACKGROUNDS */
+#p1 {
+    background-image: url("images/firstpage.jpg");
+    background-size: cover;
+    background-position: center 70%;
+    background-repeat: no-repeat;
+}
+#p2 {
+    background-image: url("images/secondpage.jpeg");
+    background-size: cover;
+    background-position: center 70%;
+    background-repeat: no-repeat;
+}
+#p3 {
+    background-image: url("images/thirdpage.jpeg");
+    background-size: cover;
+    background-position: center 70%;
+    background-repeat: no-repeat;
+}
+#p4 {
+    background-image: url("images/fourthpage.jpeg");
+    background-size: cover;
+    background-position: center 70%;
+    background-repeat: no-repeat;
+}
+#p5 {
+    background-image: url("images/fifthpage.jpeg");
+    background-size: cover;
+    background-position: center 70%;
+    background-repeat: no-repeat;
+}
+#p6 { background: linear-gradient(#121212, #ace0f9); }
+
+/* 🚆 TANK */
+.tank {
+    position: absolute;
+    bottom: 10px;
+    width: min(500px, 70vw);
+    left: 0;
+    transition: transform 1s ease;
+}
+
+/* 🤍 HIM (RIGHT SIDE FIXED) */
+.him-fixed {
+    position: fixed;
+    right: -30vw;
+    bottom: -20px;
+    width: min(900px, 90vw);
+    pointer-events: none;
+    z-index: 999;
+}
+
+/* 👤 YOU (LEFT SIDE FIXED) */
+.me-fixed {
+    position: fixed;
+    left: -30vw;
+    bottom: -20px;
+    width: min(900px, 90vw);
+    pointer-events: none;
+    z-index: 999;
+    transition: transform 1s ease;
+    transform: translateX(0);
+}
+
+/* 💌 MESSAGE */
+.message {
+    display: none;
+    position: absolute;
+    top: 250px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(255,231,202,0.95);
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 18px;
+    max-width: 90vw;
+}
+
+#p8 img {
+    width: min(320px, 60vw);
+    cursor: pointer;
+}
+
+/* 📱 MOBILE */
+@media (max-width: 768px) {
+    h1 { font-size: 22px; }
+    h4 { font-size: 14px; }
+    button { padding: 12px 30px; font-size: 14px; }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NOV -->
+<div class="page active" id="p1">
+    <h1>🧑‍🎓 November</h1>
+    <h4>It was scary to see you go... but I was proud of you ❤️</h4>
+    <img src="images/him.png" class="him-fixed">
+    <button onclick="start()">Start Journey 💚</button>
+</div>
+
+<!-- DEC -->
+<div class="page" id="p2">
+    <h1>December</h1>
+    <img src="images/tank.png" class="tank">
+    <img src="images/him.png" class="him-fixed">
+    <button onclick="move()">➡</button>
+</div>
+
+<!-- JAN -->
+<div class="page" id="p3">
+    <h1>January</h1>
+    <img src="images/tank.png" class="tank">
+    <img src="images/him.png" class="him-fixed">
+    <button onclick="move()">➡</button>
+</div>
+
+<!-- FEB -->
+<div class="page" id="p4">
+    <h1>February</h1>
+    <img src="images/tank.png" class="tank">
+    <img src="images/him.png" class="him-fixed">
+    <button onclick="move()">➡</button>
+</div>
+
+<!-- MAR -->
+<div class="page" id="p5">
+    <h1>March</h1>
+    <img src="images/tank.png" class="tank">
+    <img src="images/him.png" class="him-fixed">
+    <button onclick="move()">➡</button>
+</div>
+
+<!-- APRIL -->
+<div class="page" id="p6">
+    <h1>April 18</h1>
+    <img src="images/tank.png" class="tank">
+    <img src="images/him.png" class="him-fixed">
+    <h4>OMGGG ALMOST DONE</h4>
+    <button onclick="finalMove()">➡</button>
+</div>
+
+<!-- HUG -->
+<div class="page" id="p7">
+    <h1>🤍 Finally</h1>
+
+    <img src="images/him.png" class="him-fixed">
+    <img src="images/me.png" class="me-fixed">
+
+    <button onclick="meMove()">➡ Move to him</button>
+</div>
+
+<!-- LETTER -->
+<div class="page" id="p8">
+    <h1>✉️ Letter</h1>
+
+    <img src="images/him.png" class="him-fixed">
+    <img src="images/me.png" class="me-fixed">
+
+    <img src="images/letter.png" onclick="showMessage()">
+
+    <div class="message" id="msg">
+        Congrats paro on completing 1/4 of PMA!!<br><br>
+        I know it was hard and rewarding at the same time<br><br>
+        I am so proud of all that you have achieved and the hardwork.<br><br>
+        Inshallah many more successes to come!! MWUAH<br><br>
+        ~Your Meenu
+    </div>
+</div>
+
+<script>
+
+let step = 0;
+let finalStep = 0;
+let meStep = 0;
+let page = 2;
+
+const FINAL_X = 800;
+
+/* START */
+function start() {
+    next(2);
+}
+
+/* TANK */
+function move() {
+    step++;
+    let tank = document.querySelector(".page.active .tank");
+
+    if (step === 1) tank.style.transform = "translateX(20vw)";
+    if (step === 2) tank.style.transform = "translateX(40vw)";
+    if (step === 3) tank.style.transform = "translateX(60vw)";
+    if (step === 4) {
+        step = 0;
+        nextPage();
+    }
+}
+
+/* APRIL */
+function finalMove() {
+    finalStep++;
+    let tank = document.querySelector(".page.active .tank");
+
+    if (finalStep === 1) tank.style.transform = "translateX(40vw)";
+    else if (finalStep === 2) tank.style.transform = "translateX(70vw)";
+    else {
+        finalStep = 0;
+        next(7);
+    }
+}
+
+/* YOU MOVE */
+function meMove() {
+    meStep++;
+    let me = document.querySelector(".me-fixed");
+
+    let moveX = meStep * 250;
+
+    if (moveX >= FINAL_X) {
+        me.style.transform = `translateX(${FINAL_X}px)`;
+        meStep = 0;
+        setTimeout(() => next(8), 800);
+        return;
+    }
+
+    me.style.transform = `translateX(${moveX}px)`;
+}
+
+/* PAGE SWITCH */
+function nextPage() {
+    page++;
+    next(page);
+}
+
+function next(n) {
+    document.querySelectorAll(".page").forEach(p => p.classList.remove("active"));
+    document.getElementById("p" + n).classList.add("active");
+
+    step = 0;
+    finalStep = 0;
+    meStep = 0;
+
+    let msg = document.getElementById("msg");
+    if (msg) msg.style.display = "none";
+}
+
+/* LETTER */
+function showMessage() {
+    document.getElementById("msg").style.display = "block";
+}
+
+</script>
+
+</body>
+</html>
